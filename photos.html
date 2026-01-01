@@ -15,6 +15,32 @@
             text-align: center;
             color: #1e3c72;
         }
+        .nav-links {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .nav-links a {
+            color: #1e3c72;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            background: #e3f2fd;
+            transition: all 0.3s;
+        }
+        .nav-links a:hover {
+            background: #1e3c72;
+            color: white;
+        }
+        .nav-links a.active {
+            background: #1e3c72;
+            color: white;
+        }
         .gallery {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -29,6 +55,12 @@
 </head>
 <body>
     <h1>📷 볼리비아 광산 현장 사진</h1>
+
+    <div class="nav-links">
+        <a href="index.html">📊 투자 보고서</a>
+        <a href="photos.html" class="active">📷 현장 사진</a>
+        <a href="production.html">⚙️ 생산 관리</a>
+    </div>
     <div class="gallery">
         <img src="20190827_074712.jpg" alt="사진1">
         <img src="20191009_105532.jpg" alt="사진2">
