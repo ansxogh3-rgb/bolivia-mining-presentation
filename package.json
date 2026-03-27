@@ -1,0 +1,12 @@
+{
+  "name": "bolivia-mining-presentation",
+  "version": "1.0.0",
+  "description": "Bolivia mining investment presentation",
+  "scripts": {
+    "test": "playwright test",
+    "test:report": "playwright test --reporter=html"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0"
+  }
+}
